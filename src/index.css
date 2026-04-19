@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-outfit: "Outfit", sans-serif;
+
+  @keyframes slow-zoom {
+    0% {
+      transform: scale(1);
+    }
+    100% {
+      transform: scale(1.1);
+    }
+  }
+
+  /* Daftarkan sebagai utility animasi Tailwind */
+  --animate-slow-zoom: slow-zoom 20s infinite alternate;
+}
+
+@layer base {
+  body {
+    /* Menerapkan font Outfit ke seluruh aplikasi secara default */
+    font-family: var(--font-outfit);
+    @apply text-gray-900 bg-gray-50;
+  }
+}
